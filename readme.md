@@ -9,7 +9,7 @@ GitHub: [TABARC-Code](https://github.com/TABARC-Code)
 
 ## What this is
 
-This repo is a part ego proheject that is a ebuild of tthe Anthropic Claude skill creator to be much more funtional. So more a modular skill-building system designed to stop large prompt/skill ecosystems slowly mutating into an unmaintainable haunted forest of contradictory instructions and mystery links.
+This repo is a part ego project that is a rebuild of the Anthropic Claude skill creator to be much more funtional. So more a modular skill-building system designed to stop large prompt/skill ecosystems slowly mutating into an unmaintainable haunted forest of contradictory instructions and mystery links.
 
 Which, to be fair, is what most of them eventually become. I've been here calling my self out as well.
 
